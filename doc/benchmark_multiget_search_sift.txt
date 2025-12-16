@@ -1,0 +1,243 @@
+-> Loaded 10000 query vectors from ../data/sift/sift_query.fvecs
+-> Loaded 10000 ground truth vectors from ../data/sift/sift_groundtruth.ivecs
+Starting Search Benchmark...
+
+[Progress: 10%]
+-> Time:    19863 ms
+-> QPS:     50.3448
+-> Latency: Avg=19857.1 us, P99=104359 us
+-> Recall:  97.97 %
+-> RocksDB Stats:
+   MultiGet Calls: 0
+   MultiGet Keys:  0
+   Cache Hits:     2237176
+   Cache Misses:   1790819
+JSON_METRIC: {"scenario": "SingleGet", "label": "10%", "elapsed_ms": 19863, "qps": 50.3448, "avg_lat": 19857.1, "p99": 104359, "recall": 0.9797, "multiget_calls": 0, "multiget_keys": 0, "cache_hits": 2237176, "cache_misses": 1790819}
+
+[Progress: 20%]
+-> Time:    35375.4 ms
+-> QPS:     56.5365
+-> Latency: Avg=17681.7 us, P99=73913.4 us
+-> Recall:  97.925 %
+-> RocksDB Stats:
+   MultiGet Calls: 0
+   MultiGet Keys:  0
+   Cache Hits:     4492719
+   Cache Misses:   3615246
+JSON_METRIC: {"scenario": "SingleGet", "label": "20%", "elapsed_ms": 35375.4, "qps": 56.5365, "avg_lat": 17681.7, "p99": 73913.4, "recall": 0.97925, "multiget_calls": 0, "multiget_keys": 0, "cache_hits": 4492719, "cache_misses": 3615246}
+
+[Progress: 30%]
+-> Time:    50963.3 ms
+-> QPS:     58.8659
+-> Latency: Avg=16981.8 us, P99=53980.6 us
+-> Recall:  97.98 %
+-> RocksDB Stats:
+   MultiGet Calls: 0
+   MultiGet Keys:  0
+   Cache Hits:     6789204
+   Cache Misses:   5454756
+JSON_METRIC: {"scenario": "SingleGet", "label": "30%", "elapsed_ms": 50963.3, "qps": 58.8659, "avg_lat": 16981.8, "p99": 53980.6, "recall": 0.9798, "multiget_calls": 0, "multiget_keys": 0, "cache_hits": 6789204, "cache_misses": 5454756}
+
+[Progress: 40%]
+-> Time:    65924 ms
+-> QPS:     60.6759
+-> Latency: Avg=16474.8 us, P99=41134 us
+-> Recall:  98.0575 %
+-> RocksDB Stats:
+   MultiGet Calls: 0
+   MultiGet Keys:  0
+   Cache Hits:     8999529
+   Cache Misses:   7217577
+JSON_METRIC: {"scenario": "SingleGet", "label": "40%", "elapsed_ms": 65924, "qps": 60.6759, "avg_lat": 16474.8, "p99": 41134, "recall": 0.980575, "multiget_calls": 0, "multiget_keys": 0, "cache_hits": 8999529, "cache_misses": 7217577}
+
+[Progress: 50%]
+-> Time:    81447.7 ms
+-> QPS:     61.3891
+-> Latency: Avg=16283.3 us, P99=32480.1 us
+-> Recall:  98.1 %
+-> RocksDB Stats:
+   MultiGet Calls: 0
+   MultiGet Keys:  0
+   Cache Hits:     11266221
+   Cache Misses:   9019094
+JSON_METRIC: {"scenario": "SingleGet", "label": "50%", "elapsed_ms": 81447.7, "qps": 61.3891, "avg_lat": 16283.3, "p99": 32480.1, "recall": 0.981, "multiget_calls": 0, "multiget_keys": 0, "cache_hits": 11266221, "cache_misses": 9019094}
+
+[Progress: 60%]
+-> Time:    96068.1 ms
+-> QPS:     62.4557
+-> Latency: Avg=16005 us, P99=28446.1 us
+-> Recall:  98.195 %
+-> RocksDB Stats:
+   MultiGet Calls: 0
+   MultiGet Keys:  0
+   Cache Hits:     13381989
+   Cache Misses:   10692122
+JSON_METRIC: {"scenario": "SingleGet", "label": "60%", "elapsed_ms": 96068.1, "qps": 62.4557, "avg_lat": 16005, "p99": 28446.1, "recall": 0.98195, "multiget_calls": 0, "multiget_keys": 0, "cache_hits": 13381989, "cache_misses": 10692122}
+
+[Progress: 70%]
+-> Time:    110113 ms
+-> QPS:     63.5712
+-> Latency: Avg=15724.1 us, P99=26468.3 us
+-> Recall:  98.2357 %
+-> RocksDB Stats:
+   MultiGet Calls: 0
+   MultiGet Keys:  0
+   Cache Hits:     15451022
+   Cache Misses:   12298629
+JSON_METRIC: {"scenario": "SingleGet", "label": "70%", "elapsed_ms": 110113, "qps": 63.5712, "avg_lat": 15724.1, "p99": 26468.3, "recall": 0.982357, "multiget_calls": 0, "multiget_keys": 0, "cache_hits": 15451022, "cache_misses": 12298629}
+
+[Progress: 80%]
+-> Time:    124866 ms
+-> QPS:     64.0689
+-> Latency: Avg=15601.9 us, P99=24896.9 us
+-> Recall:  98.2112 %
+-> RocksDB Stats:
+   MultiGet Calls: 0
+   MultiGet Keys:  0
+   Cache Hits:     17611399
+   Cache Misses:   14041014
+JSON_METRIC: {"scenario": "SingleGet", "label": "80%", "elapsed_ms": 124866, "qps": 64.0689, "avg_lat": 15601.9, "p99": 24896.9, "recall": 0.982112, "multiget_calls": 0, "multiget_keys": 0, "cache_hits": 17611399, "cache_misses": 14041014}
+
+[Progress: 90%]
+-> Time:    139352 ms
+-> QPS:     64.5846
+-> Latency: Avg=15477.2 us, P99=24253.9 us
+-> Recall:  98.2533 %
+-> RocksDB Stats:
+   MultiGet Calls: 0
+   MultiGet Keys:  0
+   Cache Hits:     19713199
+   Cache Misses:   15713946
+JSON_METRIC: {"scenario": "SingleGet", "label": "90%", "elapsed_ms": 139352, "qps": 64.5846, "avg_lat": 15477.2, "p99": 24253.9, "recall": 0.982533, "multiget_calls": 0, "multiget_keys": 0, "cache_hits": 19713199, "cache_misses": 15713946}
+
+[Progress: Finish]
+-> Time:    154335 ms
+-> QPS:     64.794
+-> Latency: Avg=15427.1 us, P99=23564 us
+-> Recall:  98.25 %
+-> RocksDB Stats:
+   MultiGet Calls: 0
+   MultiGet Keys:  0
+   Cache Hits:     21882356
+   Cache Misses:   17480567
+JSON_METRIC: {"scenario": "SingleGet", "label": "Finish", "elapsed_ms": 154335, "qps": 64.794, "avg_lat": 15427.1, "p99": 23564, "recall": 0.9825, "multiget_calls": 0, "multiget_keys": 0, "cache_hits": 21882356, "cache_misses": 17480567}
+
+[Progress: 10%]
+-> Time:    14878.7 ms
+-> QPS:     67.2102
+-> Latency: Avg=14873 us, P99=18937.2 us
+-> Recall:  97.97 %
+-> RocksDB Stats:
+   MultiGet Calls: 109187
+   MultiGet Keys:  1888171
+   Cache Hits:     749102
+   Cache Misses:   1790643
+JSON_METRIC: {"scenario": "MultiGet", "label": "10%", "elapsed_ms": 14878.7, "qps": 67.2102, "avg_lat": 14873, "p99": 18937.2, "recall": 0.9797, "multiget_calls": 109187, "multiget_keys": 1888171, "cache_hits": 749102, "cache_misses": 1790643}
+
+[Progress: 20%]
+-> Time:    29959.6 ms
+-> QPS:     66.7566
+-> Latency: Avg=14974.1 us, P99=18857.3 us
+-> Recall:  97.925 %
+-> RocksDB Stats:
+   MultiGet Calls: 218489
+   MultiGet Keys:  3797647
+   Cache Hits:     1486057
+   Cache Misses:   3615133
+JSON_METRIC: {"scenario": "MultiGet", "label": "20%", "elapsed_ms": 29959.6, "qps": 66.7566, "avg_lat": 14974.1, "p99": 18857.3, "recall": 0.97925, "multiget_calls": 218489, "multiget_keys": 3797647, "cache_hits": 1486057, "cache_misses": 3615133}
+
+[Progress: 30%]
+-> Time:    45042 ms
+-> QPS:     66.6045
+-> Latency: Avg=15008.3 us, P99=18762.9 us
+-> Recall:  97.98 %
+-> RocksDB Stats:
+   MultiGet Calls: 327637
+   MultiGet Keys:  5726195
+   Cache Hits:     2235122
+   Cache Misses:   5454605
+JSON_METRIC: {"scenario": "MultiGet", "label": "30%", "elapsed_ms": 45042, "qps": 66.6045, "avg_lat": 15008.3, "p99": 18762.9, "recall": 0.9798, "multiget_calls": 327637, "multiget_keys": 5726195, "cache_hits": 2235122, "cache_misses": 5454605}
+
+[Progress: 40%]
+-> Time:    59686 ms
+-> QPS:     67.0174
+-> Latency: Avg=14915.7 us, P99=18750.8 us
+-> Recall:  98.0575 %
+-> RocksDB Stats:
+   MultiGet Calls: 436803
+   MultiGet Keys:  7583779
+   Cache Hits:     2973270
+   Cache Misses:   7217630
+JSON_METRIC: {"scenario": "MultiGet", "label": "40%", "elapsed_ms": 59686, "qps": 67.0174, "avg_lat": 14915.7, "p99": 18750.8, "recall": 0.980575, "multiget_calls": 436803, "multiget_keys": 7583779, "cache_hits": 2973270, "cache_misses": 7217630}
+
+[Progress: 50%]
+-> Time:    75357 ms
+-> QPS:     66.3508
+-> Latency: Avg=15065.5 us, P99=19076.2 us
+-> Recall:  98.1 %
+-> RocksDB Stats:
+   MultiGet Calls: 545864
+   MultiGet Keys:  9485061
+   Cache Hits:     3724600
+   Cache Misses:   9019313
+JSON_METRIC: {"scenario": "MultiGet", "label": "50%", "elapsed_ms": 75357, "qps": 66.3508, "avg_lat": 15065.5, "p99": 19076.2, "recall": 0.981, "multiget_calls": 545864, "multiget_keys": 9485061, "cache_hits": 3724600, "cache_misses": 9019313}
+
+[Progress: 60%]
+-> Time:    90537.7 ms
+-> QPS:     66.2707
+-> Latency: Avg=15083.5 us, P99=20170.4 us
+-> Recall:  98.195 %
+-> RocksDB Stats:
+   MultiGet Calls: 654823
+   MultiGet Keys:  11253940
+   Cache Hits:     4451483
+   Cache Misses:   10692517
+JSON_METRIC: {"scenario": "MultiGet", "label": "60%", "elapsed_ms": 90537.7, "qps": 66.2707, "avg_lat": 15083.5, "p99": 20170.4, "recall": 0.98195, "multiget_calls": 654823, "multiget_keys": 11253940, "cache_hits": 4451483, "cache_misses": 10692517}
+
+[Progress: 70%]
+-> Time:    104984 ms
+-> QPS:     66.6771
+-> Latency: Avg=14991.5 us, P99=21322.1 us
+-> Recall:  98.2357 %
+-> RocksDB Stats:
+   MultiGet Calls: 763546
+   MultiGet Keys:  12960189
+   Cache Hits:     5170334
+   Cache Misses:   12298974
+JSON_METRIC: {"scenario": "MultiGet", "label": "70%", "elapsed_ms": 104984, "qps": 66.6771, "avg_lat": 14991.5, "p99": 21322.1, "recall": 0.982357, "multiget_calls": 763546, "multiget_keys": 12960189, "cache_hits": 5170334, "cache_misses": 12298974}
+
+[Progress: 80%]
+-> Time:    119478 ms
+-> QPS:     66.9577
+-> Latency: Avg=14928.6 us, P99=21068.5 us
+-> Recall:  98.2112 %
+-> RocksDB Stats:
+   MultiGet Calls: 872687
+   MultiGet Keys:  14783466
+   Cache Hits:     5891728
+   Cache Misses:   14041407
+JSON_METRIC: {"scenario": "MultiGet", "label": "80%", "elapsed_ms": 119478, "qps": 66.9577, "avg_lat": 14928.6, "p99": 21068.5, "recall": 0.982112, "multiget_calls": 872687, "multiget_keys": 14783466, "cache_hits": 5891728, "cache_misses": 14041407}
+
+[Progress: 90%]
+-> Time:    133591 ms
+-> QPS:     67.3699
+-> Latency: Avg=14837.2 us, P99=20946.5 us
+-> Recall:  98.2533 %
+-> RocksDB Stats:
+   MultiGet Calls: 981628
+   MultiGet Keys:  16555725
+   Cache Hits:     6617330
+   Cache Misses:   15714232
+JSON_METRIC: {"scenario": "MultiGet", "label": "90%", "elapsed_ms": 133591, "qps": 67.3699, "avg_lat": 14837.2, "p99": 20946.5, "recall": 0.982533, "multiget_calls": 981628, "multiget_keys": 16555725, "cache_hits": 6617330, "cache_misses": 15714232}
+
+[Progress: Finish]
+-> Time:    148903 ms
+-> QPS:     67.1577
+-> Latency: Avg=14884.1 us, P99=21352.6 us
+-> Recall:  98.25 %
+-> RocksDB Stats:
+   MultiGet Calls: 1090774
+   MultiGet Keys:  18401590
+   Cache Hits:     7337718
+   Cache Misses:   17480939
+JSON_METRIC: {"scenario": "MultiGet", "label": "Finish", "elapsed_ms": 148903, "qps": 67.1577, "avg_lat": 14884.1, "p99": 21352.6, "recall": 0.9825, "multiget_calls": 1090774, "multiget_keys": 18401590, "cache_hits": 7337718, "cache_misses": 17480939}

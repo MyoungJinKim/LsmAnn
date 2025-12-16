@@ -1,0 +1,14 @@
+# Editors.
+*.sw*
+.vscode
+.DS_Store
+.cache
+
+# Python
+__pycache__
+.venv
+
+# Build directory.
+build/
+data/
+db/

@@ -1,0 +1,42 @@
+# Set the C++ standard to C++23
+WarningsAsErrors: ''
+Language: CXX
+StdCLang: c++23
+StdCXX: c++23
+
+CheckOptions:
+  - key: modernise-use-trailing-return-type.AllowShortFunctions
+    value: '1'
+  - key: cppcoreguidelines-interfaces-global-init.CheckInternalGlobals
+    value: 'true'
+
+Checks: '-*,
+  clang-analyzer-*,
+  bugprone-*,
+  cert-*,
+  cppcoreguidelines-*,
+  modernize-*,
+  performance-*,
+  readability-*,
+  misc-*,
+
+  # Exclude too aggressive or opinionated for a general config
+  -cppcoreguidelines-pro-bounds-array-to-pointer-decay, # Might be too strict for some C++ use cases
+  -cppcoreguidelines-owning-memory,
+  -cppcoreguidelines-non-private-member-variables-in-classes,
+  -modernize-use-trailing-return-type,
+  -readability-magic-numbers,
+  -readability-function-size,
+  -readability-identifier-length,
+  -readability-isolate-declaration,
+  -hicpp-*,
+  -google-*,
+  -llvm-*,
+  -altera-*,
+  -android-*,
+  -boost-*,
+  -objc-*,
+  -mpi-*,
+  -linuxkernel-*
+'
+FormatStyle: file

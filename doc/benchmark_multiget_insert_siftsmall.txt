@@ -1,0 +1,608 @@
+-> Loaded 10000 vectors from ../data/siftsmall/siftsmall_base.fvecs
+Starting SingleGet Insert Benchmark (Threads=1)...
+Config: N=10000, D=128, M=16, ef=100
+
+[Progress: 10% (1000/10000)]
+-> Time: 2014 ms
+-> QPS:  496.524
+-> Latency (us): Avg=2014.17, p50=2066.62, p99=3299.58, p99.9=3777.79
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 6300636
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-1T", "label": "10%", "elapsed_ms": 2014.00, "qps": 496.52, "avg_lat": 2014.17, "p99": 3299.58, "stalls": 0, "wal_writes": 6300636, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 20% (2000/10000)]
+-> Time: 5210.00 ms
+-> QPS:  383.88
+-> Latency (us): Avg=2605.03, p50=2662.25, p99=4533.42, p99.9=4935.42
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 12755911
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-1T", "label": "20%", "elapsed_ms": 5210.00, "qps": 383.88, "avg_lat": 2605.03, "p99": 4533.42, "stalls": 0, "wal_writes": 12755911, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 30% (3000/10000)]
+-> Time: 9143.00 ms
+-> QPS:  328.12
+-> Latency (us): Avg=3047.57, p50=3118.75, p99=5287.67, p99.9=6151.96
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 19221034
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-1T", "label": "30%", "elapsed_ms": 9143.00, "qps": 328.12, "avg_lat": 3047.57, "p99": 5287.67, "stalls": 0, "wal_writes": 19221034, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 40% (4000/10000)]
+-> Time: 13576.00 ms
+-> QPS:  294.64
+-> Latency (us): Avg=3393.76, p50=3433.38, p99=5722.54, p99.9=6415.12
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 25596753
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-1T", "label": "40%", "elapsed_ms": 13576.00, "qps": 294.64, "avg_lat": 3393.76, "p99": 5722.54, "stalls": 0, "wal_writes": 25596753, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 50% (5000/10000)]
+-> Time: 18080.00 ms
+-> QPS:  276.55
+-> Latency (us): Avg=3615.71, p50=3703.08, p99=5887.29, p99.9=6927.71
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 32073256
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-1T", "label": "50%", "elapsed_ms": 18080.00, "qps": 276.55, "avg_lat": 3615.71, "p99": 5887.29, "stalls": 0, "wal_writes": 32073256, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 60% (6000/10000)]
+-> Time: 22386.00 ms
+-> QPS:  268.02
+-> Latency (us): Avg=3730.44, p50=3804.04, p99=6051.38, p99.9=7196.42
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 38298765
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-1T", "label": "60%", "elapsed_ms": 22386.00, "qps": 268.02, "avg_lat": 3730.44, "p99": 6051.38, "stalls": 0, "wal_writes": 38298765, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 70% (7000/10000)]
+-> Time: 26654.00 ms
+-> QPS:  262.62
+-> Latency (us): Avg=3807.21, p50=3876.96, p99=6269.54, p99.9=7432.33
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 44569242
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-1T", "label": "70%", "elapsed_ms": 26654.00, "qps": 262.62, "avg_lat": 3807.21, "p99": 6269.54, "stalls": 0, "wal_writes": 44569242, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 80% (8000/10000)]
+-> Time: 31203.00 ms
+-> QPS:  256.39
+-> Latency (us): Avg=3899.81, p50=3963.17, p99=6487.54, p99.9=7895.46
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 50868578
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-1T", "label": "80%", "elapsed_ms": 31203.00, "qps": 256.39, "avg_lat": 3899.81, "p99": 6487.54, "stalls": 0, "wal_writes": 50868578, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 90% (9000/10000)]
+-> Time: 36018.00 ms
+-> QPS:  249.88
+-> Latency (us): Avg=4001.39, p50=4066.71, p99=6781.50, p99.9=7973.83
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 57201959
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-1T", "label": "90%", "elapsed_ms": 36018.00, "qps": 249.88, "avg_lat": 4001.39, "p99": 6781.50, "stalls": 0, "wal_writes": 57201959, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 100% (10000/10000)]
+-> Time: 41243.00 ms
+-> QPS:  242.47
+-> Latency (us): Avg=4123.65, p50=4172.17, p99=7077.75, p99.9=8321.29
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 63846175
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-1T", "label": "100%", "elapsed_ms": 41243.00, "qps": 242.47, "avg_lat": 4123.65, "p99": 7077.75, "stalls": 0, "wal_writes": 63846175, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+ Done!
+
+[Progress: Finish (10000/10000)]
+-> Time: 41244.00 ms
+-> QPS:  242.46
+-> Latency (us): Avg=4123.65, p50=4172.17, p99=7077.75, p99.9=8321.29
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 63846175
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-1T", "label": "Finish", "elapsed_ms": 41244.00, "qps": 242.46, "avg_lat": 4123.65, "p99": 7077.75, "stalls": 0, "wal_writes": 63846175, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+Starting MultiGet Insert Benchmark (Threads=1)...
+Config: N=10000, D=128, M=16, ef=100
+
+[Progress: 10% (1000/10000)]
+-> Time: 2380.00 ms
+-> QPS:  420.17
+-> Latency (us): Avg=2379.94, p50=2463.96, p99=4141.96, p99.9=5264.33
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 6300636
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-1T", "label": "10%", "elapsed_ms": 2380.00, "qps": 420.17, "avg_lat": 2379.94, "p99": 4141.96, "stalls": 0, "wal_writes": 6300636, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 20% (2000/10000)]
+-> Time: 6181.00 ms
+-> QPS:  323.57
+-> Latency (us): Avg=3090.68, p50=3196.46, p99=5331.88, p99.9=5960.08
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 12755911
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-1T", "label": "20%", "elapsed_ms": 6181.00, "qps": 323.57, "avg_lat": 3090.68, "p99": 5331.88, "stalls": 0, "wal_writes": 12755911, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 30% (3000/10000)]
+-> Time: 10943.00 ms
+-> QPS:  274.15
+-> Latency (us): Avg=3647.65, p50=3709.62, p99=6431.58, p99.9=10560.54
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 19221034
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-1T", "label": "30%", "elapsed_ms": 10943.00, "qps": 274.15, "avg_lat": 3647.65, "p99": 6431.58, "stalls": 0, "wal_writes": 19221034, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 40% (4000/10000)]
+-> Time: 16425.00 ms
+-> QPS:  243.53
+-> Latency (us): Avg=4105.95, p50=4094.92, p99=7379.25, p99.9=21994.38
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 25596714
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-1T", "label": "40%", "elapsed_ms": 16425.00, "qps": 243.53, "avg_lat": 4105.95, "p99": 7379.25, "stalls": 0, "wal_writes": 25596714, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 50% (5000/10000)]
+-> Time: 21734.00 ms
+-> QPS:  230.05
+-> Latency (us): Avg=4346.52, p50=4387.62, p99=7447.96, p99.9=22765.33
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 32073008
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-1T", "label": "50%", "elapsed_ms": 21734.00, "qps": 230.05, "avg_lat": 4346.52, "p99": 7447.96, "stalls": 0, "wal_writes": 32073008, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 60% (6000/10000)]
+-> Time: 26855.00 ms
+-> QPS:  223.42
+-> Latency (us): Avg=4475.40, p50=4513.62, p99=7580.33, p99.9=21994.38
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 38299224
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-1T", "label": "60%", "elapsed_ms": 26855.00, "qps": 223.42, "avg_lat": 4475.40, "p99": 7580.33, "stalls": 0, "wal_writes": 38299224, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 70% (7000/10000)]
+-> Time: 31939.00 ms
+-> QPS:  219.17
+-> Latency (us): Avg=4562.28, p50=4598.92, p99=7740.88, p99.9=19830.33
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 44566282
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-1T", "label": "70%", "elapsed_ms": 31939.00, "qps": 219.17, "avg_lat": 4562.28, "p99": 7740.88, "stalls": 0, "wal_writes": 44566282, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 80% (8000/10000)]
+-> Time: 37244.00 ms
+-> QPS:  214.80
+-> Latency (us): Avg=4655.07, p50=4689.96, p99=7875.92, p99.9=19830.33
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 50861865
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-1T", "label": "80%", "elapsed_ms": 37244.00, "qps": 214.80, "avg_lat": 4655.07, "p99": 7875.92, "stalls": 0, "wal_writes": 50861865, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 90% (9000/10000)]
+-> Time: 42761.00 ms
+-> QPS:  210.47
+-> Latency (us): Avg=4750.75, p50=4779.75, p99=8095.79, p99.9=19830.33
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 57185561
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-1T", "label": "90%", "elapsed_ms": 42761.00, "qps": 210.47, "avg_lat": 4750.75, "p99": 8095.79, "stalls": 0, "wal_writes": 57185561, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 100% (10000/10000)]
+-> Time: 48833.00 ms
+-> QPS:  204.78
+-> Latency (us): Avg=4882.80, p50=4908.00, p99=8337.62, p99.9=21994.38
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 63818699
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-1T", "label": "100%", "elapsed_ms": 48833.00, "qps": 204.78, "avg_lat": 4882.80, "p99": 8337.62, "stalls": 0, "wal_writes": 63818699, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+ Done!
+
+[Progress: Finish (10000/10000)]
+-> Time: 48834.00 ms
+-> QPS:  204.78
+-> Latency (us): Avg=4882.80, p50=4908.00, p99=8337.62, p99.9=21994.38
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 63818699
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-1T", "label": "Finish", "elapsed_ms": 48834.00, "qps": 204.78, "avg_lat": 4882.80, "p99": 8337.62, "stalls": 0, "wal_writes": 63818699, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+Starting SingleGet Insert Benchmark (Threads=4)...
+Config: N=10000, D=128, M=16, ef=100
+
+[Progress: 10% (1000/10000)]
+-> Time: 737.00 ms
+-> QPS:  1356.85
+-> Latency (us): Avg=3070.57, p50=2716.92, p99=7889.17, p99.9=8607.42
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 5905423
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-4T", "label": "10%", "elapsed_ms": 737.00, "qps": 1356.85, "avg_lat": 3070.57, "p99": 7889.17, "stalls": 0, "wal_writes": 5905423, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 20% (2000/10000)]
+-> Time: 1651.00 ms
+-> QPS:  1211.39
+-> Latency (us): Avg=3412.28, p50=3275.54, p99=8323.88, p99.9=10069.54
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 12315491
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-4T", "label": "20%", "elapsed_ms": 1651.00, "qps": 1211.39, "avg_lat": 3412.28, "p99": 8323.88, "stalls": 0, "wal_writes": 12315491, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 30% (3000/10000)]
+-> Time: 2623.00 ms
+-> QPS:  1143.73
+-> Latency (us): Avg=3628.49, p50=3657.04, p99=7971.75, p99.9=10069.54
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 18775839
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-4T", "label": "30%", "elapsed_ms": 2623.00, "qps": 1143.73, "avg_lat": 3628.49, "p99": 7971.75, "stalls": 0, "wal_writes": 18775839, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 40% (4000/10000)]
+-> Time: 3780.00 ms
+-> QPS:  1058.20
+-> Latency (us): Avg=3735.73, p50=3683.62, p99=7945.83, p99.9=10943.71
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 25262299
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-4T", "label": "40%", "elapsed_ms": 3780.00, "qps": 1058.20, "avg_lat": 3735.73, "p99": 7945.83, "stalls": 0, "wal_writes": 25262299, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 50% (5000/10000)]
+-> Time: 4930.00 ms
+-> QPS:  1014.20
+-> Latency (us): Avg=3852.17, p50=3821.83, p99=7970.88, p99.9=11102.92
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 31734415
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-4T", "label": "50%", "elapsed_ms": 4930.00, "qps": 1014.20, "avg_lat": 3852.17, "p99": 7970.88, "stalls": 0, "wal_writes": 31734415, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 60% (6000/10000)]
+-> Time: 6160.00 ms
+-> QPS:  974.03
+-> Latency (us): Avg=3871.11, p50=3830.38, p99=7945.83, p99.9=11102.92
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 38175584
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-4T", "label": "60%", "elapsed_ms": 6160.00, "qps": 974.03, "avg_lat": 3871.11, "p99": 7945.83, "stalls": 0, "wal_writes": 38175584, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 70% (7000/10000)]
+-> Time: 7455.00 ms
+-> QPS:  938.97
+-> Latency (us): Avg=3909.81, p50=3865.79, p99=7918.12, p99.9=11102.92
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 44595833
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-4T", "label": "70%", "elapsed_ms": 7455.00, "qps": 938.97, "avg_lat": 3909.81, "p99": 7918.12, "stalls": 0, "wal_writes": 44595833, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 80% (8000/10000)]
+-> Time: 8828.00 ms
+-> QPS:  906.21
+-> Latency (us): Avg=4115.60, p50=4049.12, p99=7863.21, p99.9=11102.92
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 51024210
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-4T", "label": "80%", "elapsed_ms": 8828.00, "qps": 906.21, "avg_lat": 4115.60, "p99": 7863.21, "stalls": 0, "wal_writes": 51024210, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 90% (9000/10000)]
+-> Time: 10209.00 ms
+-> QPS:  881.58
+-> Latency (us): Avg=4481.57, p50=4490.08, p99=7983.17, p99.9=11725.75
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 57557675
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-4T", "label": "90%", "elapsed_ms": 10209.00, "qps": 881.58, "avg_lat": 4481.57, "p99": 7983.17, "stalls": 0, "wal_writes": 57557675, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 100% (10000/10000)]
+-> Time: 12417.00 ms
+-> QPS:  805.35
+-> Latency (us): Avg=4627.75, p50=4679.46, p99=8079.29, p99.9=11796.88
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 64065600
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-4T", "label": "100%", "elapsed_ms": 12417.00, "qps": 805.35, "avg_lat": 4627.75, "p99": 8079.29, "stalls": 0, "wal_writes": 64065600, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+ Done!
+
+[Progress: Finish (10000/10000)]
+-> Time: 12418.00 ms
+-> QPS:  805.28
+-> Latency (us): Avg=4627.75, p50=4679.46, p99=8079.29, p99.9=11796.88
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 64065600
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "Seq-4T", "label": "Finish", "elapsed_ms": 12418.00, "qps": 805.28, "avg_lat": 4627.75, "p99": 8079.29, "stalls": 0, "wal_writes": 64065600, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+Starting MultiGet Insert Benchmark (Threads=4)...
+Config: N=10000, D=128, M=16, ef=100
+
+[Progress: 10% (1000/10000)]
+-> Time: 626.00 ms
+-> QPS:  1597.44
+-> Latency (us): Avg=2487.24, p50=2552.58, p99=3988.79, p99.9=4196.46
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 5871765
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-4T", "label": "10%", "elapsed_ms": 626.00, "qps": 1597.44, "avg_lat": 2487.24, "p99": 3988.79, "stalls": 0, "wal_writes": 5871765, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 20% (2000/10000)]
+-> Time: 1586.00 ms
+-> QPS:  1261.03
+-> Latency (us): Avg=3173.61, p50=3232.75, p99=5539.92, p99.9=6048.71
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 12290024
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-4T", "label": "20%", "elapsed_ms": 1586.00, "qps": 1261.03, "avg_lat": 3173.61, "p99": 5539.92, "stalls": 0, "wal_writes": 12290024, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 30% (3000/10000)]
+-> Time: 2701.00 ms
+-> QPS:  1110.70
+-> Latency (us): Avg=3645.06, p50=3752.67, p99=6276.29, p99.9=6825.67
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 18743753
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-4T", "label": "30%", "elapsed_ms": 2701.00, "qps": 1110.70, "avg_lat": 3645.06, "p99": 6276.29, "stalls": 0, "wal_writes": 18743753, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 40% (4000/10000)]
+-> Time: 3964.00 ms
+-> QPS:  1009.08
+-> Latency (us): Avg=3863.31, p50=3807.04, p99=6902.88, p99.9=9599.38
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 25222759
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-4T", "label": "40%", "elapsed_ms": 3964.00, "qps": 1009.08, "avg_lat": 3863.31, "p99": 6902.88, "stalls": 0, "wal_writes": 25222759, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 50% (5000/10000)]
+-> Time: 5294.00 ms
+-> QPS:  944.47
+-> Latency (us): Avg=4059.63, p50=4070.08, p99=7091.62, p99.9=9749.58
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 31701137
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-4T", "label": "50%", "elapsed_ms": 5294.00, "qps": 944.47, "avg_lat": 4059.63, "p99": 7091.62, "stalls": 0, "wal_writes": 31701137, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 60% (6000/10000)]
+-> Time: 6686.00 ms
+-> QPS:  897.40
+-> Latency (us): Avg=4139.13, p50=4138.25, p99=7236.33, p99.9=9749.58
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 38137567
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-4T", "label": "60%", "elapsed_ms": 6686.00, "qps": 897.40, "avg_lat": 4139.13, "p99": 7236.33, "stalls": 0, "wal_writes": 38137567, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 70% (7000/10000)]
+-> Time: 8142.00 ms
+-> QPS:  859.74
+-> Latency (us): Avg=4222.98, p50=4207.96, p99=7485.21, p99.9=10103.17
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 44562914
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-4T", "label": "70%", "elapsed_ms": 8142.00, "qps": 859.74, "avg_lat": 4222.98, "p99": 7485.21, "stalls": 0, "wal_writes": 44562914, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 80% (8000/10000)]
+-> Time: 9655.00 ms
+-> QPS:  828.59
+-> Latency (us): Avg=4664.91, p50=4643.42, p99=8246.12, p99.9=10431.88
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 50964591
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-4T", "label": "80%", "elapsed_ms": 9655.00, "qps": 828.59, "avg_lat": 4664.91, "p99": 8246.12, "stalls": 0, "wal_writes": 50964591, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 90% (9000/10000)]
+-> Time: 11176.00 ms
+-> QPS:  805.30
+-> Latency (us): Avg=4900.34, p50=4940.75, p99=8404.54, p99.9=10712.42
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 57523763
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-4T", "label": "90%", "elapsed_ms": 11176.00, "qps": 805.30, "avg_lat": 4900.34, "p99": 8404.54, "stalls": 0, "wal_writes": 57523763, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+[Progress: 100% (10000/10000)]
+-> Time: 13438.00 ms
+-> QPS:  744.16
+-> Latency (us): Avg=5075.12, p50=5182.00, p99=8600.50, p99.9=10712.42
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 64030924
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-4T", "label": "100%", "elapsed_ms": 13438.00, "qps": 744.16, "avg_lat": 5075.12, "p99": 8600.50, "stalls": 0, "wal_writes": 64030924, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+ Done!
+
+[Progress: Finish (10000/10000)]
+-> Time: 13439.00 ms
+-> QPS:  744.10
+-> Latency (us): Avg=5075.12, p50=5182.00, p99=8600.50, p99.9=10712.42
+-> RocksDB Stats:
+   Stall Duration (us): 0
+   WAL Written (bytes): 64030924
+   Compaction (bytes):  0
+   Cache Misses:        0
+   Flush (bytes):       0
+--------------------------------------
+JSON_METRIC: {"scenario": "MultiGet-4T", "label": "Finish", "elapsed_ms": 13439.00, "qps": 744.10, "avg_lat": 5075.12, "p99": 8600.50, "stalls": 0, "wal_writes": 64030924, "compaction": 0, "cache_misses": 0, "flush_bytes": 0}
+
+
+================ CHECKPOINT COMPARISON ================
+Metric            Seq-1T      MultiGet-1T Seq-4T      MultiGet-4T 
+
+Time (ms)
+Scenario          41244       48834       12418       13439       
+
+QPS
+Scenario          242.5       204.8       805.3       744.1       
+
+Latency Avg(us)
+Scenario          4123.6      4882.8      4627.8      5075.1      
+
+Latency p99(us)
+Scenario          7077.8      8337.6      8079.3      8600.5      
+
+Stalls (us)
+Scenario          0           0           0           0           
